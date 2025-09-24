@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8">
   <title>Dashboard - IHM</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css">
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
-  <aside class="sidebar">
+  <div class="sidebar">
     <h2>Dashboard</h2>
     <ul>
       <li>Accueil</li>
@@ -16,38 +16,56 @@
       <li class="active">Tableau de bord</li>
       <li>Contacts</li>
     </ul>
-  </aside>
+  </div>
 
   <div class="main">
     <div class="topbar">
-      <div class="spacer"></div>
-      <div class="user"><img src="https://via.placeholder.com/32" alt="utilisateur"></div>
+      <div class="user">
+        <img src="https://via.placeholder.com/30" alt="Pierre Valarcher">
+      </div>
     </div>
 
-    <section class="cards">
-      <article class="card"><h3>3450</h3><p>Nombre de ventes</p><span class="green">↑ 25%</span></article>
-      <article class="card"><h3>35 256 $</h3><p>Revenu des ventes</p><span class="green">↑ 15%</span></article>
-      <article class="card"><h3>35 256 $</h3><p>Prix moyen</p><span class="red">↓ 15%</span></article>
-      <article class="card"><h3>15 893</h3><p>Opérations</p></article>
-    </section>
+    <div class="cards">
+      <div class="card">
+        <h3>3450</h3>
+        <p>Nombre de ventes</p>
+        <span class="green">↑ 25%</span>
+      </div>
+      <div class="card">
+        <h3>35 256 $</h3>
+        <p>Revenu des ventes</p>
+        <span class="green">↑ 15%</span>
+      </div>
+      <div class="card">
+        <h3>35 256 $</h3>
+        <p>Prix moyen</p>
+        <span class="red">↓ 15%</span>
+      </div>
+      <div class="card">
+        <h3>15 893</h3>
+        <p>Opérations</p>
+      </div>
+    </div>
 
-    <section class="charts">
+    <div class="charts">
       <div class="chartBox">
         <h4>Vue d’ensemble du marché</h4>
         <canvas id="marketChart"></canvas>
       </div>
-    </section>
+    </div>
 
-    <section class="bottom">
+    <div class="bottom">
       <div class="chartBox small">
         <h4>Aperçu des ventes</h4>
         <canvas id="overviewChart"></canvas>
+        <button id="toggleChartBtn">Changer en Barres</button>
       </div>
+
       <div class="chartBox small">
         <h4>Analyse des ventes</h4>
         <canvas id="salesChart"></canvas>
       </div>
-    </section>
+    </div>
   </div>
 
   <script src="script.js"></script>

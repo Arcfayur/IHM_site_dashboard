@@ -1,15 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: Arial, sans-serif;
+  font-family: 'Poppins', sans-serif;
 }
+
 body {
   display: flex;
   background: #f7f9fc;
-  color: #222;
 }
 
+/* Sidebar */
 .sidebar {
   width: 230px;
   background: #163853;
@@ -22,72 +25,83 @@ body {
   display: flex;
   flex-direction: column;
 }
+
 .sidebar h2 {
   margin-bottom: 40px;
   font-size: 20px;
-  font-weight: bold;
 }
+
 .sidebar ul {
   list-style: none;
   display: flex;
   flex-direction: column;
   gap: 25px;
+  flex: 1;
 }
+
 .sidebar ul li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s, color 0.3s;
   padding: 10px 15px;
   border-radius: 8px;
-  transition: background 0.3s, color 0.3s;
 }
-.sidebar ul li:hover {
-  background: rgba(255,255,255,0.1);
-}
+
 .sidebar ul li.active {
   color: #00bfff;
   font-weight: bold;
 }
 
+/* Main */
 .main {
   margin-left: 230px;
-  padding: 20px;
   flex: 1;
+  padding: 20px;
 }
+
 .topbar {
   display: flex;
   justify-content: flex-end;
   margin-bottom: 20px;
+  padding-right: 10px;
 }
+
+.topbar .user {
+  display: flex;
+  align-items: center;
+}
+
 .topbar .user img {
   border-radius: 50%;
-  border: 2px solid #00bfff;
+  margin-left: 10px;
 }
 
 .cards {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
+  gap: 15px;
   margin-bottom: 20px;
 }
+
 .card {
   background: white;
   padding: 20px;
-  border-radius: 12px;
-  transition: transform 0.2s;
+  border-radius: 10px;
 }
-.card:hover {
-  transform: translateY(-3px);
-}
+
 .card h3 {
   font-size: 22px;
-  margin-bottom: 5px;
 }
+
 .green {
-  color: #28a745;
-  font-weight: bold;
+  color: green;
 }
+
 .red {
-  color: #dc3545;
-  font-weight: bold;
+  color: red;
 }
 
 .charts {
@@ -95,30 +109,76 @@ body {
   gap: 20px;
   margin-bottom: 20px;
 }
+
 .chartBox {
   background: white;
   padding: 20px;
-  border-radius: 12px;
+  border-radius: 10px;
   flex: 1;
-  min-height: 300px;
+  min-height: 50vh;
 }
 
-/* Bottom section */
+
+.sideInfo {
+  width: 250px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.sideInfo ul {
+  list-style: none;
+}
+
+.sideInfo li {
+  margin: 10px 0;
+}
+
+/* Bottom */
 .bottom {
   display: flex;
   gap: 20px;
 }
+
 .small {
   flex: 1;
-  min-height: 300px;
-  background: white;
-  border-radius: 12px;
-  padding: 20px;
 }
 
+.circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 8px solid #00bfff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: bold;
+  margin: 20px auto;
+}
+
+/* Camembert */
 #overviewChart {
-  max-width: 180px;
-  max-height: 180px;
-  margin: 0 auto;
+  max-width: 800px;
+  max-height: 1000px;
+  margin: 20px auto;
   display: block;
+}
+
+/* Bouton toggle */
+#toggleChartBtn {
+  display: block;
+  margin: 15px auto 0;
+  padding: 8px 12px;
+  background: #00bfff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+#toggleChartBtn:hover {
+  background: #0090cc;
 }
