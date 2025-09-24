@@ -167,7 +167,7 @@ body {
 
 #salesChart {
   max-width: 800px;   /* largeur max */
-  max-height: 450px;  /* hauteur max */
+  max-height: 400px;  /* hauteur max */
   margin-top: 100px;
   display: block;
 }
