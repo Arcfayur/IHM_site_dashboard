@@ -11,6 +11,8 @@ body {
   display: flex;
   background: #f7f9fc;
 }
+
+/* Sidebar */
 .sidebar {
   width: 230px;
   background: #163853;
@@ -53,6 +55,7 @@ body {
   font-weight: bold;
 }
 
+/* Main */
 .main {
   margin-left: 230px;
   flex: 1;
@@ -131,6 +134,7 @@ body {
   margin: 10px 0;
 }
 
+/* Bottom */
 .bottom {
   display: flex;
   gap: 20px;
@@ -153,13 +157,15 @@ body {
   margin: 20px auto;
 }
 
+/* Camembert */
 #overviewChart {
-  max-width: 800px;
-  max-height: 1000px;
-  margin: 20px auto;
+  max-width: 400px;
+  max-height: 250px;
+  margin: 50px auto;
   display: block;
 }
 
+/* Bouton toggle */
 #toggleChartBtn {
   display: block;
   margin: 15px auto 0;
