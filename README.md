@@ -38,3 +38,5 @@ Le but du projet est de créer 2 applications web en HTML et CSS et javascript a
 ##  Aperçu du Dashboard final
 
 ![image](img/SCREEN.png)
+
+![image](img/SCREEN2.png)
