@@ -1,0 +1,19 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; background: #f7f9fc; color: #222; }
+
+/* Sidebar */
+.sidebar {
+  width: 230px;
+  background: #163853;
+  color: #fff;
+  position: fixed; top: 0; left: 0; bottom: 0;
+  padding: 30px 20px;
+  display: flex; flex-direction: column;
+}
+.sidebar h2 { margin-bottom: 40px; font-size: 20px; }
+.sidebar ul { list-style: none; display: flex; flex-direction: column; gap: 25px; }
+.sidebar ul li { cursor: pointer; }
+.sidebar ul li.active { color: #00bfff; font-weight: bold; }
+
+/* Main */
+.main { margin-left: 230px; padding: 24px; }
