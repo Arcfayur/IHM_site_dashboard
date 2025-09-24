@@ -20,15 +20,14 @@ Le but du projet est de créer 2 applications web en HTML et CSS et javascript a
 
 - Créer un **tableau de bord interactif** en HTML/CSS.  
 - Respecter les **bonnes pratiques UI/UX**.  
-- Implémenter une interface **responsive** et agréable à utiliser.  
 - Tester l’expérience utilisateur pour améliorer la navigation et l’ergonomie.  
 
 
 
 ## Technologies utilisées
 
-- **HTML5** → structure du projet  
-- **CSS3** → mise en page et design (responsive, animations, glassmorphisme)  
+- **HTML** → structure du projet  
+- **CSS** → mise en page et design (responsive, animations, glassmorphisme)  
 - **JavaScript (Chart.js)** → visualisation de données (graphiques dynamiques)  
 
 
