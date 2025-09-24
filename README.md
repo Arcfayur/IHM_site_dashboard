@@ -38,4 +38,4 @@ Ce projet a pour but de concevoir et développer une interface claire, moderne e
 
 ##  Aperçu du Dashboard
 
-![image](wireframe/wireframe_recettes.jpg)
+![image](img/SCREEN.png)
