@@ -160,10 +160,18 @@ body {
 /* Camembert */
 #overviewChart {
   max-width: 400px;
-  max-height: 250px;
+  max-height: 350px;
   margin: 50px auto;
   display: block;
 }
+
+#salesChart {
+  max-width: 800px;   /* largeur max */
+  max-height: 450px;  /* hauteur max */
+  margin-top: 100px;
+  display: block;
+}
+
 
 /* Bouton toggle */
 #toggleChartBtn {
