@@ -2,7 +2,7 @@
 
 ## Consigne 
 
-Le but du projet est de créer 2 applications web en html css et javascript avec le même design : un site de recettes de cuisine et un Dashboard, par groupe de 6. Au moins une de ces applications devra être responsive.
+Le but du projet est de créer 2 applications web en HTML et CSS et javascript avec le même design : un site de recettes de cuisine et un Dashboard, par groupe de 6. Au moins une de ces applications devra être responsive.
 
 ## Membres et rôles
 
