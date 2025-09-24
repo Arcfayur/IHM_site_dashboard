@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <title>Dashboard - IHM</title>
   <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 </head>
 <body>
   <aside class="sidebar">
@@ -24,18 +25,17 @@
     </div>
 
     <section class="cards">
-      <article class="card">
-        <h3>3450</h3><p>Nombre de ventes</p><span class="green">↑ 25%</span>
-      </article>
-      <article class="card">
-        <h3>35 256 $</h3><p>Revenu des ventes</p><span class="green">↑ 15%</span>
-      </article>
-      <article class="card">
-        <h3>35 256 $</h3><p>Prix moyen</p><span class="red">↓ 15%</span>
-      </article>
-      <article class="card">
-        <h3>15 893</h3><p>Opérations</p>
-      </article>
+      <article class="card"><h3>3450</h3><p>Nombre de ventes</p><span class="green">↑ 25%</span></article>
+      <article class="card"><h3>35 256 $</h3><p>Revenu des ventes</p><span class="green">↑ 15%</span></article>
+      <article class="card"><h3>35 256 $</h3><p>Prix moyen</p><span class="red">↓ 15%</span></article>
+      <article class="card"><h3>15 893</h3><p>Opérations</p></article>
+    </section>
+
+    <section class="charts">
+      <div class="chartBox">
+        <h4>Vue d’ensemble du marché</h4>
+        <canvas id="marketChart"></canvas>
+      </div>
     </section>
   </div>
 
