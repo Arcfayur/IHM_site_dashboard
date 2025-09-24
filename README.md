@@ -7,11 +7,15 @@ Ce projet a pour but de concevoir et développer une interface claire, moderne e
 
 ## 👥 Équipe – Groupe *Dashboard*
 
-| Membres   | Rôle             |
-|-----------|------------------|
-| **Hicham** | Développeur HTML/CSS |
-| **Wael**   | UI Designer          |
-| **Adam**   | Testeur UX           |
+
+| Membres       | Rôles         | Groupe     |
+| ------------- | ------------- | ---------- |
+| Hicham        | HTML/CSS      | Dashboard  |
+| Wael          | UI Designer   | Dashboard  |
+| Adam          | Testeur UX    | Dashboard  |
+| Arwa          | Testeuse UX   | Recettes   |
+| Michel        | HTML/CSS      | Recettes   |
+| Lukas         | UI Designer   | Recettes   |
 
 ---
 
@@ -32,13 +36,6 @@ Ce projet a pour but de concevoir et développer une interface claire, moderne e
 
 ---
 
-## Organisation du travail
-
-- **Wael (UI Designer)** : Conception des maquettes et guidelines graphiques.  
-- **Hicham (HTML/CSS)** : Développement du front-end et intégration de l’interface.  
--  **Adam (Testeur UX)** : Tests utilisateurs, retours ergonomiques et améliorations.  
-
----
-
 ##  Aperçu du Dashboard
 
+![image](wireframe/wireframe_recettes.jpg)
