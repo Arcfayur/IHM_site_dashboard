@@ -1,12 +1,10 @@
-# 📊 Dashboard – Projet IHM
+# Compte rendu du site de recettes
 
-Bienvenue dans le projet **Dashboard** réalisé dans le cadre du BUT Informatique.  
-Ce projet a pour but de concevoir et développer une interface claire, moderne et fonctionnelle permettant de visualiser et gérer différentes informations via un tableau de bord interactif.  
+## Consigne 
 
----
+Le but du projet est de créer 2 applications web en html css et javascript avec le même design : un site de recettes de cuisine et un Dashboard, par groupe de 6. Au moins une de ces applications devra être responsive.
 
-## 👥 Équipe – Groupe *Dashboard*
-
+## Membres et rôles
 
 | Membres       | Rôles         | Groupe     |
 | ------------- | ------------- | ---------- |
@@ -17,7 +15,6 @@ Ce projet a pour but de concevoir et développer une interface claire, moderne e
 | Michel        | HTML/CSS      | Recettes   |
 | Lukas         | UI Designer   | Recettes   |
 
----
 
 ##  Objectifs du projet
 
@@ -26,7 +23,7 @@ Ce projet a pour but de concevoir et développer une interface claire, moderne e
 - Implémenter une interface **responsive** et agréable à utiliser.  
 - Tester l’expérience utilisateur pour améliorer la navigation et l’ergonomie.  
 
----
+
 
 ## Technologies utilisées
 
@@ -34,7 +31,6 @@ Ce projet a pour but de concevoir et développer une interface claire, moderne e
 - **CSS3** → mise en page et design (responsive, animations, glassmorphisme)  
 - **JavaScript (Chart.js)** → visualisation de données (graphiques dynamiques)  
 
----
 
 ##  Wireframe du Dashboard
 
