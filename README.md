@@ -15,7 +15,7 @@ Ce projet a pour but de concevoir et développer une interface claire, moderne e
 
 ---
 
-## 🎯 Objectifs du projet
+##  Objectifs du projet
 
 - Créer un **tableau de bord interactif** en HTML/CSS.  
 - Respecter les **bonnes pratiques UI/UX**.  
@@ -24,7 +24,7 @@ Ce projet a pour but de concevoir et développer une interface claire, moderne e
 
 ---
 
-## 🛠️ Technologies utilisées
+## Technologies utilisées
 
 - **HTML5** → structure du projet  
 - **CSS3** → mise en page et design (responsive, animations, glassmorphisme)  
@@ -32,22 +32,13 @@ Ce projet a pour but de concevoir et développer une interface claire, moderne e
 
 ---
 
-## 📐 Organisation du travail
+## Organisation du travail
 
-- 🎨 **Wael (UI Designer)** : Conception des maquettes et guidelines graphiques.  
-- 💻 **Hicham (HTML/CSS)** : Développement du front-end et intégration de l’interface.  
-- 🔎 **Adam (Testeur UX)** : Tests utilisateurs, retours ergonomiques et améliorations.  
-
----
-
-## 📸 Aperçu du Dashboard
-
-*(👉 Ajouter ici une capture d’écran du dashboard une fois finalisé)*  
+- **Wael (UI Designer)** : Conception des maquettes et guidelines graphiques.  
+- **Hicham (HTML/CSS)** : Développement du front-end et intégration de l’interface.  
+-  **Adam (Testeur UX)** : Tests utilisateurs, retours ergonomiques et améliorations.  
 
 ---
 
-## 🚀 Installation & Lancement
+##  Aperçu du Dashboard
 
-1. **Cloner le repository** :  
-   ```bash
-   git clone https://github.com/ton-projet/dashboard.git
