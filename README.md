@@ -27,7 +27,7 @@ Le but du projet est de créer 2 applications web en HTML et CSS et javascript a
 ## Technologies utilisées
 
 - **HTML** → structure du projet  
-- **CSS** → mise en page et design (responsive, animations, glassmorphisme)  
+- **CSS** → mise en page et design
 - **JavaScript (Chart.js)** → visualisation de données (graphiques dynamiques)  
 
 
